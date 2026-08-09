@@ -17,11 +17,7 @@ Studio Code.
 
 Files derived from upstream:
 
-    themes/2026-dark.json
     themes/2026-light.json
-    themes/dark_modern.json
-    themes/dark_plus.json
-    themes/dark_vs.json
     themes/light_modern.json
     themes/light_plus.json
     themes/light_vs.json

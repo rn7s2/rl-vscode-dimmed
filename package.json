@@ -1,7 +1,7 @@
 {
   "name": "rl-vscode-dimmed",
-  "displayName": "Dimmed 2026 Themes (Dark & Light)",
-  "description": "Warm, dimmed variants of the VS Code Dark 2026 and Light 2026 color themes, packaged as a standalone, installable extension.",
+  "displayName": "Dimmed Light 2026 Theme",
+  "description": "A warm, dimmed variant of the VS Code Light 2026 color theme, packaged as a standalone, installable extension.",
   "version": "0.0.1",
   "publisher": "rl125",
   "license": "MIT",
@@ -10,8 +10,9 @@
   ],
   "keywords": [
     "theme",
-    "dark",
     "light",
+    "dimmed",
+    "warm",
     "2026",
     "color-theme"
   ],
@@ -31,12 +32,6 @@
   },
   "contributes": {
     "themes": [
-      {
-        "id": "Dimmed Dark 2026",
-        "label": "Dimmed Dark 2026",
-        "uiTheme": "vs-dark",
-        "path": "./themes/2026-dark.json"
-      },
       {
         "id": "Dimmed Light 2026",
         "label": "Dimmed Light 2026",

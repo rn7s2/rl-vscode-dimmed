@@ -1,25 +1,25 @@
-# Dimmed 2026 Themes (Dark & Light)
+# Dimmed Light 2026 Theme
 
-Warm, dimmed variants of Visual Studio Code's **Dark 2026** and **Light 2026**
-color themes, packaged as a standalone, installable VS Code extension.
+A warm, dimmed variant of Visual Studio Code's **Light 2026** color theme,
+packaged as a standalone, installable VS Code extension.
 
-These theme files are copied verbatim from the built-in `vscode.theme-defaults`
-extension that ships with Visual Studio Code, together with the base themes they
-`include` so the extension is fully self-contained.
+The entire UI surface/border palette is re-toned to a cohesive warm cream ramp
+(with the editor as the deepest, most-dimmed surface), while accents, syntax
+token colors and foreground text are left unchanged. The base theme files are
+copied from the built-in `vscode.theme-defaults` extension, together with the
+base themes they `include`, so the extension is fully self-contained.
 
-## Themes
+## Theme
 
-| Theme      | UI base   | File                     |
-| ---------- | --------- | ------------------------ |
-| Dimmed Dark 2026  | `vs-dark` | `themes/2026-dark.json`  |
-| Dimmed Light 2026 | `vs`      | `themes/2026-light.json` |
+| Theme             | UI base | File                     |
+| ----------------- | ------- | ------------------------ |
+| Dimmed Light 2026 | `vs`    | `themes/2026-light.json` |
 
-### Include chains
+### Include chain
 
-Each 2026 theme layers on top of the built-in "Modern" / "+" / "Visual Studio"
-base themes via the `include` field. All of these files are bundled:
+The theme layers on top of the built-in "Modern" / "+" / "Visual Studio" base
+themes via the `include` field. All of these files are bundled:
 
-- **Dimmed Dark 2026:** `2026-dark.json` → `dark_modern.json` → `dark_plus.json` → `dark_vs.json`
 - **Dimmed Light 2026:** `2026-light.json` → `light_modern.json` → `light_plus.json` → `light_vs.json`
 
 ## Install
@@ -39,7 +39,7 @@ Host, then pick the theme via `Preferences: Color Theme`.
 
 ## Usage
 
-`Cmd/Ctrl+K Cmd/Ctrl+T` → choose **Dimmed Dark 2026** or **Dimmed Light 2026**.
+`Cmd/Ctrl+K Cmd/Ctrl+T` → choose **Dimmed Light 2026**.
 
 ## Source & license
 

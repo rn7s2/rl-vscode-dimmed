@@ -2,6 +2,13 @@
 
 ## [Unreleased]
 
+### Removed
+
+- Dropped the **Dimmed Dark 2026** theme and its base files
+  (`2026-dark.json`, `dark_modern.json`, `dark_plus.json`, `dark_vs.json`).
+  The base Dark 2026 is already very dark, so the warm dim was barely
+  perceptible; this extension now focuses solely on the light variant.
+
 ### Changed
 
 - Renamed the themes to **Dimmed Dark 2026** and **Dimmed Light 2026** (ids,
