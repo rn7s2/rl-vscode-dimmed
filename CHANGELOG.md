@@ -7,15 +7,20 @@
 - Renamed the themes to **Dimmed Dark 2026** and **Dimmed Light 2026** (ids,
   labels and theme `name` fields) so they are distinct from VS Code's built-in
   2026 themes in the picker.
-- Dimmed the core surfaces of both 2026 themes in a hierarchy —
-  **editor (most dimmed) → terminal → panel** — using **warm** tints
-  (amber-toned darks, cream-toned lights; R > G > B) instead of neutral greys:
-  - **Dimmed Dark 2026:** editor `#121314→#100D0A`, terminal `#191A1B→#15110C`,
-    panel `#191A1B→#1A150F`.
-  - **Dimmed Light 2026:** editor `#FFFFFF→#F0EAE1`, terminal `→#F4EFE7`
-    (key added), panel `#FAFAFD→#F8F4ED`.
+- Re-toned the **entire** UI surface/border palette to a cohesive **warm**
+  ramp (R > G > B) instead of dimming only a few surfaces. The base theme's
+  small steps between adjacent elements are preserved, so nothing clashes —
+  the whole window is gently, globally dimmed with the editor as the deepest
+  point. (Inspired by iredchuk/light-plus-dimmed's smooth, global approach.)
+  - **Dimmed Dark 2026** ramp: editor `#100D0A` → terminal `#15110C` →
+    chrome (sidebar/activity/status/title/tabs/inputs) `#17130E` →
+    panel `#1A150F` → menus & widgets `#1D1812`; borders warmed to `#251F19`.
+  - **Dimmed Light 2026** ramp: editor `#EFE9DF` → terminal `#F2EDE4` →
+    panel `#F5F0E7` → chrome `#F6F2EA` → inputs/dropdowns `#FBF8F2`;
+    borders warmed to `#EAE6DC`.
   - Editor-group surfaces (gutter, sticky scroll, breadcrumb, active/hover tab)
     track the editor background for a cohesive look.
+  - Accents, syntax token colors and foreground text are left unchanged.
 
 ## [0.0.1] - 2026
 
