@@ -1,15 +1,15 @@
-# Dimmed Light 2026 Theme
+# RL's Dimmed Themes
 
-A warm, dimmed variant of Visual Studio Code's **Light 2026** color theme,
-packaged as a standalone, installable VS Code extension.
+A collection of warm, **dimmed** color themes for Visual Studio Code, packaged
+as a single installable extension. More dimmed themes will be added over time.
 
-The entire UI surface/border palette is re-toned to a cohesive warm cream ramp
+Each theme re-tones the entire UI surface/border palette to a cohesive warm ramp
 (with the editor as the deepest, most-dimmed surface), while accents, syntax
-token colors and foreground text are left unchanged. The base theme files are
-copied from the built-in `vscode.theme-defaults` extension, together with the
-base themes they `include`, so the extension is fully self-contained.
+token colors and foreground text are left unchanged. Base theme files are copied
+from the built-in `vscode.theme-defaults` extension, together with the base
+themes they `include`, so the extension is fully self-contained.
 
-## Theme
+## Themes
 
 | Theme             | UI base | File                     |
 | ----------------- | ------- | ------------------------ |
