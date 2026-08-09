@@ -1,7 +1,7 @@
-# VS Code 2026 Themes (Dark & Light)
+# Dimmed 2026 Themes (Dark & Light)
 
-The official Visual Studio Code **Dark 2026** and **Light 2026** color themes,
-packaged as a standalone, installable VS Code extension.
+Warm, dimmed variants of Visual Studio Code's **Dark 2026** and **Light 2026**
+color themes, packaged as a standalone, installable VS Code extension.
 
 These theme files are copied verbatim from the built-in `vscode.theme-defaults`
 extension that ships with Visual Studio Code, together with the base themes they
@@ -11,16 +11,16 @@ extension that ships with Visual Studio Code, together with the base themes they
 
 | Theme      | UI base   | File                     |
 | ---------- | --------- | ------------------------ |
-| Dark 2026  | `vs-dark` | `themes/2026-dark.json`  |
-| Light 2026 | `vs`      | `themes/2026-light.json` |
+| Dimmed Dark 2026  | `vs-dark` | `themes/2026-dark.json`  |
+| Dimmed Light 2026 | `vs`      | `themes/2026-light.json` |
 
 ### Include chains
 
 Each 2026 theme layers on top of the built-in "Modern" / "+" / "Visual Studio"
 base themes via the `include` field. All of these files are bundled:
 
-- **Dark 2026:** `2026-dark.json` → `dark_modern.json` → `dark_plus.json` → `dark_vs.json`
-- **Light 2026:** `2026-light.json` → `light_modern.json` → `light_plus.json` → `light_vs.json`
+- **Dimmed Dark 2026:** `2026-dark.json` → `dark_modern.json` → `dark_plus.json` → `dark_vs.json`
+- **Dimmed Light 2026:** `2026-light.json` → `light_modern.json` → `light_plus.json` → `light_vs.json`
 
 ## Install
 
@@ -39,7 +39,7 @@ Host, then pick the theme via `Preferences: Color Theme`.
 
 ## Usage
 
-`Cmd/Ctrl+K Cmd/Ctrl+T` → choose **Dark 2026** or **Light 2026**.
+`Cmd/Ctrl+K Cmd/Ctrl+T` → choose **Dimmed Dark 2026** or **Dimmed Light 2026**.
 
 ## Source & license
 
