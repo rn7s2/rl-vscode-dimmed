@@ -21,7 +21,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "https://github.com/rl125/rl-vscode-dimmed.git"
+    "url": "https://github.com/rn7s2/rl-vscode-dimmed.git"
   },
   "scripts": {
     "package": "vsce package",
