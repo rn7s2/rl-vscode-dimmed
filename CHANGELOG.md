@@ -1,5 +1,16 @@
 # Changelog
 
+## [0.0.2]
+
+### Changed
+
+- **Dimmed Light 2026**: made the editor active-line background clearly
+  visible but soft (`editor.lineHighlightBackground` → `#E2DACA`; previously
+  `#E6E0D540`, which was nearly invisible against the editor background), and
+  made the vertical rulers legible (`editorRuler.foreground` → `#C7BDA7`;
+  previously `#F3EFE6`, which was lighter than the background and effectively
+  hidden).
+
 ## [Unreleased]
 
 ### Removed

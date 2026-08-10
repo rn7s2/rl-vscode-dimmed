@@ -2,7 +2,7 @@
   "name": "rl-vscode-dimmed",
   "displayName": "RL's Dimmed Themes",
   "description": "A collection of warm, dimmed VS Code color themes. Currently ships Dimmed Light 2026.",
-  "version": "0.0.1",
+  "version": "0.0.2",
   "publisher": "ruiqi-lei",
   "license": "MIT",
   "categories": [
